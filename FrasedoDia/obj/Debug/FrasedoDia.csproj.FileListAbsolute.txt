@@ -1,0 +1,14 @@
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\bin\Debug\FrasedoDia.exe.config
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\bin\Debug\FrasedoDia.exe
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\bin\Debug\FrasedoDia.pdb
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\bin\Debug\Newtonsoft.Json.dll
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\bin\Debug\Newtonsoft.Json.xml
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.csproj.AssemblyReference.cache
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.Form1.resources
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.Properties.Resources.resources
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.csproj.GenerateResource.cache
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.csproj.CoreCompileInputs.cache
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.csproj.Up2Date
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.exe
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.pdb
+C:\Users\SAI-PC\source\repos\FrasedoDia\FrasedoDia\obj\Debug\FrasedoDia.exe.config
